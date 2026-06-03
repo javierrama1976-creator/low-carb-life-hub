@@ -1,0 +1,6 @@
+{
+  "name": "Low-Carb Life Hub",
+  "description": "Un hub móvil interactivo para sustitución inteligente de carbohidratos (CarbSwap) y planificación de menús bajos en carbohidratos para 7 días.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
